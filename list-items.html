@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomia del Compromesso Storico | Progetto DH (1972-1978)</title>
+
+    <!-- METADATI DUBLIN CORE NELL'HEAD -->
+    <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+    <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
+    <meta name="DC.Title" content="Anatomia del Compromesso Storico: Fonti della Crisi Cilena e Strategia del PCI (1972-1978)">
+    <meta name="DC.Creator" content="Enrico Berlinguer">
+    <meta name="DC.Contributor" content="Progetto Universitario Digital Humanities - Alma Mater Studiorum">
+    <meta name="DC.Subject" scheme="DCTERMS.LCSH" content="Partito comunista italiano; Compromesso storico; Chile--History--Coup d'état, 1973; Democrazia cristiana">
+    <meta name="DC.Description" content="Raccolta eterogenea ed edizione digitale critica integrale dei tre saggi di Enrico Berlinguer su Rinascita dopo il golpe cileno del 1973.">
+    <meta name="DC.Publisher" content="Alma Mater Studiorum - Università di Bologna">
+    <meta name="DC.Date" scheme="DCTERMS.W3CDTF" content="1973-09-28/1973-10-12">
+    <meta name="DC.Type" scheme="DCTERMS.DCMIType" content="Collection">
+    <meta name="DC.Format" scheme="DCTERMS.IMT" content="text/html">
+    <meta name="DC.Identifier" content="https://fixer064.github.io/Compromesso-Storico/">
+    <meta name="DC.Source" content="Rinascita, anno XXX, nn. 38-39-40 (1973) - Archivio Fondazione Gramsci">
+    <meta name="DC.Language" scheme="DCTERMS.ISO639-2" content="ita">
+    <meta name="DC.Coverage" scheme="DCTERMS.TGN" content="Italia; Santiago del Cile (1972-1978)">
+    <meta name="DC.Rights" content="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+
+    <!-- FOGLIO DI STILE ESTERNO -->
+    <link rel="stylesheet" type="text/css" href="style/style.css">
+</head>
+<body>
+
+
+<header>
+        <h1>Anatomia del Compromesso Storico (1972-1978)</h1>
+        <h2>Crisi cilena, Eurocomunismo e strategia politica del PCI di Enrico Berlinguer: Edizione Digitale e Rete Semantica</h2>
+    </header>
+
+    <!-- NAVBAR A 4 VISTE -->
+    <nav class="sticky-navbar" role="navigation" aria-label="Menu principale">
+        <a class="nav-link" href="index.html">1. Home &amp; Progetto</a>
+        <a class="nav-link active" href="list-items.html">2. Catalogo (10 Item &amp; Timeline)</a>
+        <a class="nav-link" href="item.html">3. Pagina Item (Trilogia Integrale 1973)</a>
+        <a class="nav-link" href="dati.html">4. Pagina Dati (LOD &amp; Developer Tool)</a>
+    </nav>
+
+<!-- VISTA 2: CATALOGO -->
+    <div id="view-catalogo" class="page-view">
+        <h2 class="section-title">Catalogo delle Risorse Multimediali (10 Item Eterogenei: 1972-1978)</h2>
+        
+        <div class="catalog-controls">
+            <div class="filter-btn-group" role="group" aria-label="Filtra per tipologia">
+                <button class="active-filter" onclick="filterCatalog('all', this)">Tutti gli Item (10)</button>
+                <button onclick="filterCatalog('testo', this)">📄 Testi (1)</button>
+                <button onclick="filterCatalog('immagine', this)">📷 Immagini (3)</button>
+                <button onclick="filterCatalog('video', this)">🎞️ Video (6)</button>
+            </div>
+            <div>
+                <input type="text" id="catalogSearch" class="search-input" onkeyup="searchCatalog()" placeholder="🔍 Ricerca libera (es. Allende, Ring, 1972)...">
+            </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid">
+            <!-- ITEM 01: TRILOGIA INTEGRALE DI BERLINGUER (3 TESTI INTEGRALI) -->
+            <div class="item-card" id="item-01" data-category="testo">
+                <div class="item-card-header">
+                    <span>ID: ITEM-01 | 28 Set. - 12 Ott. 1973</span>
+                    <span class="badge-type">3 Testi Integrali (TEI)</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Riflessioni sull'Italia dopo i fatti del Cile (Trilogia integrale: I, II, III)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Enrico Berlinguer (VIAF: 5024806)<br>
+                        <strong>DC:Source:</strong> «Rinascita», a. XXX, nn. 38, 39, 40 (Archivio Gramsci: SCR_0522-0524)<br>
+                        <strong>Standard:</strong> Dublin Core + XML/TEI P5 (313 annotazioni semantiche)
+                    </div>
+                    <p>Edizione critica integrale dei tre saggi pubblicati dopo il golpe cileno: 1. <em>Imperialismo e coesistenza alla luce dei fatti cileni</em> (28 sett.); 2. <em>Via democratica e violenza reazionaria</em> (5 ott.); 3. <em>Alleanze sociali e schieramenti politici</em> (12 ott.).</p>
+                    <div class="media-embed-box">
+                        <button class="btn-action" style="width: 100%; margin-top: 0; margin-bottom: 6px;" onclick="window.location.href='item.html?essay=all'">Apri Edizione Integrale dei 3 Saggi &rarr;</button>
+                        <div class="direct-link-bar">
+                            <a href="item.html?essay=essay-1">I. 28 Sett.</a>
+                            <a href="item.html?essay=essay-2">II. 5 Ott.</a>
+                            <a href="item.html?essay=essay-3">III. 12 Ott.</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 02: VIDEO -->
+            <div class="item-card" id="item-02" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-02 | 11 Settembre 1973</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Ultimo discorso di Salvador Allende (Radio Magallanes)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Salvador Allende (Wikidata: Q440)<br>
+                        <strong>DC:Coverage:</strong> Santiago del Cile, Palacio de La Moneda<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1 (Video/Audio storico, 06:02 min)
+                    </div>
+                    <p>Documento filmato e sonoro dell'ultima allocuzione trasmessa da Allende durante il golpe militare: la denuncia del tradimento delle forze armate, del capitale imperialista e la certezza che «si apriranno di nuovo i grandi viali».</p>
+                    <div class="media-embed-box">
+                        <div class="video-responsive">
+                            <iframe src="https://www.youtube.com/embed/6Sb3P4c9EOY" title="Ultimo discorso di Salvador Allende" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="direct-link-bar">
+                            <span>🎞️ Fonte Video/Audio:</span>
+                            <a href="https://www.youtube.com/watch?v=6Sb3P4c9EOY" target="_blank">Link Diretto Video (YouTube) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 03: IMMAGINE -->
+            <div class="item-card" id="item-03" data-category="immagine">
+                <div class="item-card-header">
+                    <span>ID: ITEM-03 | 11 Settembre 1973</span>
+                    <span class="badge-type">Immagine</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Golpe de Estado in Cile (11 settembre 1973)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Biblioteca del Congreso Nacional de Chile / Wikimedia<br>
+                        <strong>DC:Type:</strong> StillImage (Fotografia storica b/n)<br>
+                        <strong>Standard:</strong> Dublin Core + VRA Core 4.0
+                    </div>
+                    <p>Documentazione fotografica delle operazioni militari a Santiago del Cile durante il colpo di Stato dell'11 settembre 1973 contro il governo di Unidad Popular, evento scatenante della riflessione strategica del PCI.</p>
+                    <div class="media-embed-box">
+                        <img class="single-thumb" src="img/fotografie/golpe-cile-1973.jpg" onerror="this.onerror=null; this.src='https://commons.wikimedia.org/wiki/Special:FilePath/Golpe_de_Estado_1973.jpg';" alt="Golpe de Estado in Cile 1973" onclick="openLightbox(this.src, 'ITEM-03: Golpe de Estado in Cile (11 settembre 1973) - Wikimedia Commons')">
+                        <div class="direct-link-bar">
+                            <span>🔍 Clicca sulla foto per ingrandire</span>
+                            <a href="https://commons.wikimedia.org/wiki/Category:1973_coup_d%27%C3%A9tat_in_Chile#/media/File:Golpe_de_Estado_1973.jpg/2" target="_blank">Link Diretto Wikimedia &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 04: IMMAGINE -->
+            <div class="item-card" id="item-04" data-category="immagine">
+                <div class="item-card-header">
+                    <span>ID: ITEM-04 | Autunno 1973</span>
+                    <span class="badge-type">Immagine</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Mobilitazione e manifestazioni in Italia contro il golpe cileno</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Fondo Fotografico Rivoir / Le Vite dei Giusti<br>
+                        <strong>DC:Coverage:</strong> Italia (Autunno 1973)<br>
+                        <strong>Standard:</strong> Dublin Core + VRA Core 4.0 (Fotografia analogica)
+                    </div>
+                    <p>Testimonianza fotografica della vasta mobilitazione popolare e sindacale nelle piazze italiane in solidarietà con il popolo cileno e contro la giunta militare di Pinochet nell'autunno del 1973.</p>
+                    <div class="media-embed-box">
+                        <img class="single-thumb" src="img/fotografie/manifestazioni-italia-cile-1973.jpg" onerror="this.onerror=null; this.src='https://levitedeigiusti.ch/wp/wp-content/uploads/2019/09/Rivoir003-4a.jpg';" alt="Manifestazioni in Italia per il Cile" onclick="openLightbox(this.src, 'ITEM-04: Manifestazioni in Italia per il Cile (Fondo Rivoir)')">
+                        <div class="direct-link-bar">
+                            <span>🔍 Clicca sulla foto per ingrandire</span>
+                            <a href="https://levitedeigiusti.ch/wp/wp-content/uploads/2019/09/Rivoir003-4a.jpg" target="_blank">Link Diretto Immagine &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 05: IMMAGINE (LE 7 TAVOLE INTEGRALI DI RINASCITA NN. 38, 39, 40) -->
+            <div class="item-card" id="item-05" data-category="immagine">
+                <div class="item-card-header">
+                    <span>ID: ITEM-05 | 28 Set. - 12 Ott. 1973</span>
+                    <span class="badge-type">Immagine (7 Tavole)</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Trilogia cilena su «Rinascita»: Scansioni integrali dei 3 articoli (7 pagine)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Enrico Berlinguer / Archivio Fondazione Gramsci<br>
+                        <strong>DC:Source:</strong> «Rinascita», a. XXX, n. 38 (pp. 3-4), n. 39 (pp. 3-4), n. 40 (pp. 3-5)<br>
+                        <strong>Standard:</strong> Dublin Core + METS/MODS (Digitalizzazione completa multipagina)
+                    </div>
+                    <p>Riproduzioni digitali integrali di tutte le 7 pagine originali della trilogia su «Rinascita»: <strong>I.</strong> <em>Imperialismo e coesistenza alla luce dei fatti cileni</em> (tavv. 1-2); <strong>II.</strong> <em>Via democratica e violenza reazionaria</em> (tavv. 1-2); <strong>III.</strong> <em>Alleanze sociali e schieramenti politici</em> (tavv. 1-3).</p>
+                    <div class="media-embed-box">
+                        <div class="rinascita-gallery">
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Imperialismo e coesistenza alla luce dei fatti cileni(1).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0522/SCR_0522_0001.jpg';" alt="Imperialismo e coesistenza alla luce dei fatti cileni (1)" title="Clicca per ingrandire: Art. I, p. 3" onclick="openLightbox(this.src, 'Articolo I (tav. 1) — Rinascita n. 38, 28 sett. 1973, p. 3: Imperialismo e coesistenza alla luce dei fatti cileni')">
+                                <span>Art. I (1) p. 3</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Imperialismo e coesistenza alla luce dei fatti cileni(2).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0522/SCR_0522_0002.jpg';" alt="Imperialismo e coesistenza alla luce dei fatti cileni (2)" title="Clicca per ingrandire: Art. I, p. 4" onclick="openLightbox(this.src, 'Articolo I (tav. 2) — Rinascita n. 38, 28 sett. 1973, p. 4: Imperialismo e coesistenza alla luce dei fatti cileni')">
+                                <span>Art. I (2) p. 4</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Via democratica e violenza reazionaria(1).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0523/SCR_0523_0001.jpg';" alt="Via democratica e violenza reazionaria (1)" title="Clicca per ingrandire: Art. II, p. 3" onclick="openLightbox(this.src, 'Articolo II (tav. 1) — Rinascita n. 39, 5 ott. 1973, p. 3: Via democratica e violenza reazionaria')">
+                                <span>Art. II (1) p. 3</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Via democratica e violenza reazionaria(2).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0523/SCR_0523_0002.jpg';" alt="Via democratica e violenza reazionaria (2)" title="Clicca per ingrandire: Art. II, p. 4" onclick="openLightbox(this.src, 'Articolo II (tav. 2) — Rinascita n. 39, 5 ott. 1973, p. 4: Via democratica e violenza reazionaria')">
+                                <span>Art. II (2) p. 4</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Alleanze sociali e schieramenti politici(1).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0524/SCR_0524_0001.jpg';" alt="Alleanze sociali e schieramenti politici (1)" title="Clicca per ingrandire: Art. III, p. 3" onclick="openLightbox(this.src, 'Articolo III (tav. 1) — Rinascita n. 40, 12 ott. 1973, p. 3: Alleanze sociali e schieramenti politici')">
+                                <span>Art. III (1) p. 3</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Alleanze sociali e schieramenti politici(2).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0524/SCR_0524_0002.jpg';" alt="Alleanze sociali e schieramenti politici (2)" title="Clicca per ingrandire: Art. III, p. 4" onclick="openLightbox(this.src, 'Articolo III (tav. 2) — Rinascita n. 40, 12 ott. 1973, p. 4: Alleanze sociali e schieramenti politici')">
+                                <span>Art. III (2) p. 4</span>
+                            </div>
+                            <div class="rinascita-thumb-item">
+                                <img src="img/rinascita/Alleanze sociali e schieramenti politici(3).jpg" onerror="this.onerror=null; this.src='https://enricoberlinguer.fondazionegramsci.org/attach-gallery/SCR_0524/SCR_0524_0003.jpg';" alt="Alleanze sociali e schieramenti politici (3)" title="Clicca per ingrandire: Art. III, p. 5" onclick="openLightbox(this.src, 'Articolo III (tav. 3) — Rinascita n. 40, 12 ott. 1973, p. 5: Alleanze sociali e schieramenti politici')">
+                                <span>Art. III (3) p. 5</span>
+                            </div>
+                        </div>
+                        <div class="direct-link-bar">
+                            <span>🔍 Clicca sulle 7 tavole per ingrandirle</span>
+                            <a href="item.html?essay=all">Vai all'Edizione TEI &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 06: VIDEO -->
+            <div class="item-card" id="item-06" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-06 | 13-17 Marzo 1972</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>XIII Congresso Nazionale del PCI (Milano, 13-17 marzo 1972)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> Archivio Audiovisivo del Movimento Operaio e Democratico (AAMOD)<br>
+                        <strong>DC:Date:</strong> 1972-03-17 (Durata: 1h 06m 20s)<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1 (MovingImage)
+                    </div>
+                    <p>Filmato storico delle conclusioni di Enrico Berlinguer al XIII Congresso di Milano (in cui viene eletto segretario generale). Berlinguer delinea l'attenzione verso i ceti medi produttivi, cita l'intervento del delegato cileno e propone un'alternativa democratica di governo.</p>
+                    <div class="media-embed-box">
+                        <div class="video-responsive">
+                            <iframe src="https://www.youtube.com/embed/Txb-iFVFa80" title="13 Congresso nazionale del PCI" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="direct-link-bar">
+                            <span>🎞️ Fonte AAMOD:</span>
+                            <a href="https://www.youtube.com/watch?v=Txb-iFVFa80" target="_blank">Link Diretto Video (YouTube) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 07: VIDEO -->
+            <div class="item-card" id="item-07" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-07 | Autunno 1976</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Trasmissione televisiva «Ring» (RAI Tg2) con Enrico Berlinguer (1976)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> RAI - Radiotelevisione Italiana (Conduttore: Aldo Falivena)<br>
+                        <strong>DC:Date:</strong> 1976 (Durata: 46m 11s)<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1
+                    </div>
+                    <p>Documento televisivo integrale dopo il balzo del PCI al 34,4%. Berlinguer si oppone all'invio della nazionale di Coppa Davis nel Cile di Pinochet, ribadisce il rifiuto di un governo delle sinistre col 51% per non spaccare l'Italia, discute il consenso del ceto medio e garantisce la permanenza nella NATO.</p>
+                    <div class="media-embed-box">
+                        <div class="video-responsive">
+                            <iframe src="https://www.youtube.com/embed/CEvXB2MTiIg" title="Ring - con Enrico Berlinguer" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="direct-link-bar">
+                            <span>📺 Fonte RAI Rewind:</span>
+                            <a href="https://www.youtube.com/watch?v=CEvXB2MTiIg" target="_blank">Link Diretto Video (YouTube) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 08: VIDEO -->
+            <div class="item-card" id="item-08" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-08 | 1973-1978 (Ed. 2021)</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Il Compromesso Storico: il confronto tra Berlinguer e Aldo Moro («Passato e Presente»)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> RAI Cultura — Passato e Presente (Protagonisti: E. Berlinguer, A. Moro)<br>
+                        <strong>DC:Type:</strong> MovingImage / Programma televisivo storiografico (RaiPlay)<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1 (MovingImage)
+                    </div>
+                    <p>Approfondimento televisivo e documentario dedicato alla stagione del «compromesso storico» e al dialogo politico tra Enrico Berlinguer e Aldo Moro: dalla genesi delle tesi di «Rinascita» (1973) alla «strategia dell'attenzione» democristiana (1975), fino al superamento della <em>conventio ad excludendum</em> nei governi di Solidarietà Nazionale (1976-1978).</p>
+                    <div class="media-embed-box">
+                        <div class="direct-link-bar" style="border-top: none; padding-top: 0;">
+                            <span>🎞️ Fonte Video RaiPlay:</span>
+                            <a href="https://www.raiplay.it/video/2021/06/Passato-e-Presente---Il-Compromesso-Storico--0466a9d1-7244-4df2-bbf6-bc6458bea972.html" target="_blank">Passato e Presente: Il Compromesso Storico (RaiPlay) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 09: VIDEO -->
+            <div class="item-card" id="item-09" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-09 | Approfondimento Audiovisivo</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Il compromesso storico visto da Berlinguer - Il «pericolo cileno»</h4>
+                    <div class="item-meta">
+                        <strong>DC:Subject:</strong> Compromesso storico (Q1620962); Shock petrolifero 1973<br>
+                        <strong>DC:Type:</strong> MovingImage / Documentario didattico (03:54 min)<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1
+                    </div>
+                    <p>Video-analisi storica che inquadra la nascita del compromesso storico nel contesto della crisi energetica del 1973 (Guerra del Kippur), della strategia della tensione in Italia e della caduta di Salvador Allende.</p>
+                    <div class="media-embed-box">
+                        <div class="video-responsive">
+                            <iframe src="https://www.youtube.com/embed/Su6Cr6zkg8c" title="Il pericolo cileno" allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="direct-link-bar">
+                            <span>🎞️ Fonte Video:</span>
+                            <a href="https://www.youtube.com/watch?v=Su6Cr6zkg8c" target="_blank">Link Diretto Video (YouTube) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITEM 10: VIDEO -->
+            <div class="item-card" id="item-10" data-category="video">
+                <div class="item-card-header">
+                    <span>ID: ITEM-10 | 2-3 Marzo 1977 (Ed. 2022)</span>
+                    <span class="badge-type">Video</span>
+                </div>
+                <div class="item-card-body">
+                    <h4>Berlinguer, la rivoluzione gentile — Vertice a Madrid sull'Eurocomunismo (1977)</h4>
+                    <div class="item-meta">
+                        <strong>DC:Creator:</strong> RAI Documentari / RaiPlay (Protagonisti: E. Berlinguer, G. Marchais, S. Carrillo)<br>
+                        <strong>DC:Coverage:</strong> Madrid, Spagna (2-3 marzo 1977)<br>
+                        <strong>Standard:</strong> Dublin Core + PBCore 2.1 (MovingImage)
+                    </div>
+                    <p>Contributo audiovisivo d'archivio dedicato allo storico vertice di Madrid (2-3 marzo 1977) tra i segretari dei partiti comunisti italiano (Berlinguer), francese (Marchais) e spagnolo (Carrillo), che sancisce la via democratica e pluralista al socialismo in Europa occidentale (Eurocomunismo), diretta evoluzione delle tesi del 1973.</p>
+                    <div class="media-embed-box">
+                        <div class="direct-link-bar" style="border-top: none; padding-top: 0;">
+                            <span>🎞️ Fonte Video RaiPlay:</span>
+                            <a href="https://www.raiplay.it/video/2022/04/Berlinguer-la-rivoluzione-gentile---Vertice-a-Madrid-604c83b1-7b04-421b-85b7-bce4a32d270b.html" target="_blank">Berlinguer, la rivoluzione gentile: Vertice a Madrid (RaiPlay) &nearr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section style="margin-top: 60px;">
+            <h2 class="section-title">Navigazione Temporale: Linea del Tempo (1972-1978)</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">13-17 Marzo 1972 — XIII Congresso del PCI a Milano [ITEM-06]</div>
+                    <p>Enrico Berlinguer viene eletto segretario generale e pronuncia il discorso conclusivo (documentato nel filmato AAMOD).</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">11 Settembre 1973 — Colpo di Stato in Cile e Piazze Italiane [ITEM-02, ITEM-03, ITEM-04]</div>
+                    <p>Le forze armate cilene bombardano La Moneda. Salvador Allende pronuncia il suo ultimo discorso a Radio Magallanes.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">28 Settembre - 12 Ottobre 1973 — La trilogia integrale su «Rinascita» [ITEM-01, ITEM-05, ITEM-09]</div>
+                    <p>Berlinguer pubblica i tre saggi su «Rinascita» (28 settembre, 5 ottobre, 12 ottobre 1973, conservati nelle scansioni <code>SCR_0522</code>, <code>0523</code>, <code>0524</code> della Fondazione Gramsci).</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">21 Febbraio 1975 — La «strategia dell'attenzione» e il dialogo Berlinguer-Moro [ITEM-08]</div>
+                    <p>Aldo Moro apre al confronto istituzionale con il PCI preparando la stagione della Solidarietà Nazionale (ricostruita nel programma storiografico RAI <em>Passato e Presente</em>).</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Giugno - Autunno 1976 — Il PCI al 34,4%, la «non sfiducia» e la puntata di «Ring» [ITEM-07]</div>
+                    <p>Nasce il governo Andreotti III. A <em>Ring</em> (RAI Tg2) Berlinguer discute di Cile, NATO e ceto medio.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">2-3 Marzo 1977 - 16 Marzo 1978 — Vertice Eurocomunista di Madrid e Rapimento Moro [ITEM-10]</div>
+                    <p>Dal vertice di Madrid tra Berlinguer, Marchais e Carrillo (documentato nel filmato RAI <em>Berlinguer, la rivoluzione gentile</em>) fino al sequestro di Aldo Moro in via Fani.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+<div id="imageModal" class="modal-lightbox" onclick="closeLightbox()">
+        <span class="modal-close">&times;</span>
+        <img id="modalImg" src="" alt="Ingrandimento fonte storica">
+        <div id="modalCaption" class="modal-caption"></div>
+    </div>
+
+<footer>
+        <p><strong>Anatomia del Compromesso Storico (1972-1978)</strong> — Progetto di Digital Humanities e Patrimonio Culturale sul Web</p>
+        <p>Standard implementati: HTML5, CSS3, XML/TEI P5, Dublin Core (ISO 15836), VRA Core 4.0, METS/MODS, PBCore 2.1 | Licenza <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
