@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anatomia del Compromesso Storico | Pagina Dati e Analisi</title>
+
+    <!-- METADATI DUBLIN CORE NELL'HEAD -->
+    <link rel="schema.DC" href="http://purl.org/dc/elements/1.1/">
+    <link rel="schema.DCTERMS" href="http://purl.org/dc/terms/">
+    <meta name="DC.Title" content="Anatomia del Compromesso Storico: Fonti della Crisi Cilena e Strategia del PCI (1972-1978)">
+    <meta name="DC.Creator" content="Enrico Berlinguer">
+    <meta name="DC.Contributor" content="Progetto Universitario Digital Humanities - Alma Mater Studiorum">
+    <meta name="DC.Subject" scheme="DCTERMS.LCSH" content="Partito comunista italiano; Compromesso storico; Chile--History--Coup d'état, 1973; Democrazia cristiana">
+    <meta name="DC.Description" content="Raccolta eterogenea ed edizione digitale critica integrale dei tre saggi di Enrico Berlinguer su Rinascita dopo il golpe cileno del 1973.">
+    <meta name="DC.Publisher" content="Alma Mater Studiorum - Università di Bologna">
+    <meta name="DC.Date" scheme="DCTERMS.W3CDTF" content="1973-09-28/1973-10-12">
+    <meta name="DC.Type" scheme="DCTERMS.DCMIType" content="Collection">
+    <meta name="DC.Format" scheme="DCTERMS.IMT" content="text/html">
+    <meta name="DC.Identifier" content="https://fixer064.github.io/Compromesso-Storico/">
+    <meta name="DC.Source" content="Rinascita, anno XXX, nn. 38-39-40 (1973) - Archivio Fondazione Gramsci">
+    <meta name="DC.Language" scheme="DCTERMS.ISO639-2" content="ita">
+    <meta name="DC.Coverage" scheme="DCTERMS.TGN" content="Italia; Santiago del Cile (1972-1978)">
+    <meta name="DC.Rights" content="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+
+    <!-- FOGLIO DI STILE ESTERNO -->
+    <link rel="stylesheet" type="text/css" href="style/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Anatomia del Compromesso Storico (1972-1978)</h1>
+        <h2>Crisi cilena, Eurocomunismo e strategia politica del PCI di Enrico Berlinguer: Edizione Digitale e Rete Semantica</h2>
+    </header>
+
+    <!-- NAVBAR A 4 VISTE -->
+    <nav class="sticky-navbar" role="navigation" aria-label="Menu principale">
+        <a class="nav-link" href="index.html">1. Home &amp; Progetto</a>
+        <a class="nav-link" href="list-items.html">2. Catalogo (10 Item &amp; Timeline)</a>
+        <a class="nav-link" href="item.html">3. Pagina Item (Trilogia Integrale 1973)</a>
+        <a class="nav-link active" href="dati.html">4. Pagina Dati (LOD &amp; Analisi)</a>
+    </nav>
+
+    <!-- VISTA 4: PAGINA DEI DATI -->
+    <div id="view-dati" class="page-view">
+
+        <!-- RIEPILOGO NUMERICO DEL CORPUS -->
+        <section class="stats-strip" aria-label="Numeri chiave del progetto">
+            <div class="stat-card">
+                <span class="stat-number">3</span>
+                <span class="stat-label">Saggi integrali («Rinascita», 1973)</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">313</span>
+                <span class="stat-label">Annotazioni semantiche TEI P5</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">23</span>
+                <span class="stat-label">Entità storiche riconciliate (LOD)</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">10</span>
+                <span class="stat-label">Risorse nel Catalogo (1972–1978)</span>
+            </div>
+        </section>
+
+        <!-- SEZIONE 1: TABELLA DI CONTROLLO D'AUTORITÀ E LINKED OPEN DATA -->
+        <section class="home-section">
+            <h2 class="section-title">Indice delle Entità e Controllo d'Autorità (Linked Open Data)</h2>
+            <p class="section-intro">
+                Questa tabella collega persone, partiti, luoghi, eventi e concetti presenti nel progetto ai rispettivi identificatori internazionali (<strong>Wikidata</strong>, <strong>VIAF</strong>, <strong>SBN</strong>, <strong>ISNI</strong>, <strong>LCCN/LCSH</strong>, <strong>GND</strong> e <strong>Getty TGN</strong>), garantendo disambiguazione univoca e interoperabilità dei dati.
+            </p>
+
+            <!-- Barra di filtraggio e ricerca libera sulla tabella -->
+            <div class="catalog-controls dati-controls">
+                <div class="filter-btn-group" role="group" aria-label="Filtra entità per categoria">
+                    <button class="active-filter" onclick="filterDataTable('all', this)">Tutte (23)</button>
+                    <button onclick="filterDataTable('persona', this)">👤 Persone (11)</button>
+                    <button onclick="filterDataTable('organizzazione', this)">🏛️ Partiti e Organizzazioni (5)</button>
+                    <button onclick="filterDataTable('concetto', this)">💡 Concetti, Eventi e Movimenti (3)</button>
+                    <button onclick="filterDataTable('luogo', this)">🌍 Luoghi (4)</button>
+                </div>
+                <div>
+                    <input type="text" id="dataSearch" class="search-input" onkeyup="searchDataTable()" placeholder="🔍 Cerca nome, Q-ID, VIAF o SBN...">
+                </div>
+            </div>
+
+            <div class="table-scroll">
+                <table class="standards-table lod-table" id="lodTable">
+                    <thead>
+                        <tr>
+                            <th>Entità (Forma normalizzata)</th>
+                            <th>Forme nel testo</th>
+                            <th>Categoria</th>
+                            <th>Identificatori principali</th>
+                            <th>Altri repertori</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- PERSONE (11) -->
+                        <tr data-ent-type="persona">
+                            <td><strong>Berlinguer, Enrico (1922–1984)</strong><br><small>Segretario generale del PCI</small></td>
+                            <td>Enrico Berlinguer</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q164995" target="_blank" rel="noopener noreferrer">Wikidata: Q164995 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/5024806" target="_blank" rel="noopener noreferrer">VIAF: 5024806 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV004858</span> <span class="auth-chip">ISNI: 0000000107966404</span> <span class="auth-chip">LCCN: n79065167</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Allende Gossens, Salvador (1908–1973)</strong><br><small>Presidente della Repubblica del Cile</small></td>
+                            <td>Allende</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q440" target="_blank" rel="noopener noreferrer">Wikidata: Q440 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/97618187" target="_blank" rel="noopener noreferrer">VIAF: 97618187 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">ISNI: 0000000121446616</span> <span class="auth-chip">LCCN: n50022993</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Moro, Aldo (1916–1978)</strong><br><small>Statista e Presidente del Consiglio DC</small></td>
+                            <td><em>Catalogo</em> (<a href="list-items.html#item-08">ITEM-08</a>)</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q171834" target="_blank" rel="noopener noreferrer">Wikidata: Q171834 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/73876435" target="_blank" rel="noopener noreferrer">VIAF: 73876435 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV012891</span> <span class="auth-chip">ISNI: 0000000110294469</span> <span class="auth-chip">LCCN: n78096123</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Togliatti, Palmiro (1893–1964)</strong><br><small>Segretario generale del PCI</small></td>
+                            <td>Togliatti</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q310158" target="_blank" rel="noopener noreferrer">Wikidata: Q310158 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/27151541" target="_blank" rel="noopener noreferrer">VIAF: 27151541 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV012634</span> <span class="auth-chip">ISNI: 0000000122777038</span> <span class="auth-chip">LCCN: n79040145</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Gramsci, Antonio (1891–1937)</strong><br><small>Filosofo marxista e dirigente del PCd'I</small></td>
+                            <td>Antonio Gramsci · Gramsci</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q83003" target="_blank" rel="noopener noreferrer">Wikidata: Q83003 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/44299576" target="_blank" rel="noopener noreferrer">VIAF: 44299576 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV008358</span> <span class="auth-chip">LCCN: n78095485</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Longo, Luigi (1900–1980)</strong><br><small>Segretario e Presidente del PCI</small></td>
+                            <td>Longo</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q150543" target="_blank" rel="noopener noreferrer">Wikidata: Q150543 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/4972081" target="_blank" rel="noopener noreferrer">VIAF: 4972081 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV037541</span> <span class="auth-chip">ISNI: 0000000108646402</span> <span class="auth-chip">LCCN: n50042265</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Ul'janov, Vladimir Il'ič (1870–1924)</strong><br><small>Rivoluzionario e statista sovietico</small></td>
+                            <td>Lenin · lenin</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q1394" target="_blank" rel="noopener noreferrer">Wikidata: Q1394 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/7393146" target="_blank" rel="noopener noreferrer">VIAF: 7393146 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">GND: 118640402</span> <span class="auth-chip">LCCN: n80067085</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Andreotti, Giulio (1919–2013)</strong><br><small>Presidente del Consiglio DC</small></td>
+                            <td>Andreotti</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q50005" target="_blank" rel="noopener noreferrer">Wikidata: Q50005 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/109833019" target="_blank" rel="noopener noreferrer">VIAF: 109833019 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV010934</span> <span class="auth-chip">ISNI: 0000000080784060</span> <span class="auth-chip">LCCN: n79060359</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Scelba, Mario (1901–1991)</strong><br><small>Ministro dell'Interno e Presidente del Consiglio</small></td>
+                            <td>Scelba</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q367342" target="_blank" rel="noopener noreferrer">Wikidata: Q367342 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/51738446" target="_blank" rel="noopener noreferrer">VIAF: 51738446 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV084298</span> <span class="auth-chip">LCCN: n82141557</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Tambroni Armaroli, Fernando (1901–1963)</strong><br><small>Presidente del Consiglio DC (1960)</small></td>
+                            <td>Tambroni</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q314004" target="_blank" rel="noopener noreferrer">Wikidata: Q314004 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/37819451" target="_blank" rel="noopener noreferrer">VIAF: 37819451 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: LO1V042246</span> <span class="auth-chip">LCCN: n90727137</span></td>
+                        </tr>
+                        <tr data-ent-type="persona">
+                            <td><strong>Mussolini, Benito (1883–1945)</strong><br><small>Capo del Governo del regime fascista</small></td>
+                            <td>Mussolini</td>
+                            <td><span class="ent-badge ent-pers">Persona</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q23559" target="_blank" rel="noopener noreferrer">Wikidata: Q23559 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/90162262" target="_blank" rel="noopener noreferrer">VIAF: 90162262 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV092078</span> <span class="auth-chip">LCCN: n78095482</span></td>
+                        </tr>
+
+                        <!-- ORGANIZZAZIONI E PARTITI (5) -->
+                        <tr data-ent-type="organizzazione">
+                            <td><strong>Partito Comunista Italiano (1921–1991)</strong><br><small>Partito politico</small></td>
+                            <td>«partito comunista» · «Pci» · «forze popolari di ispirazione comunista»</td>
+                            <td><span class="ent-badge ent-org">Organizzazione</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q461886" target="_blank" rel="noopener noreferrer">Wikidata: Q461886 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/159457224" target="_blank" rel="noopener noreferrer">VIAF: 159457224 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">SBN: CFIV002342</span> <span class="auth-chip">ISNI: 0000000121927719</span> <span class="auth-chip">GND: 3008-9</span></td>
+                        </tr>
+                        <tr data-ent-type="organizzazione">
+                            <td><strong>Democrazia Cristiana (1943–1994)</strong><br><small>Partito politico</small></td>
+                            <td>«Democrazia cristiana» · «Dc» · «forze popolari di ispirazione cattolica»</td>
+                            <td><span class="ent-badge ent-org">Organizzazione</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q815348" target="_blank" rel="noopener noreferrer">Wikidata: Q815348 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/137215176" target="_blank" rel="noopener noreferrer">VIAF: 137215176 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">ISNI: 0000000122910193</span> <span class="auth-chip">GND: 291-4</span> <span class="auth-chip">LCCN: n79006461</span></td>
+                        </tr>
+                        <tr data-ent-type="organizzazione">
+                            <td><strong>Partito Socialista Italiano (1892–1994)</strong><br><small>Partito politico</small></td>
+                            <td>«partito socialista» · «movimento socialista»</td>
+                            <td><span class="ent-badge ent-org">Organizzazione</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q590750" target="_blank" rel="noopener noreferrer">Wikidata: Q590750 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/132541533" target="_blank" rel="noopener noreferrer">VIAF: 132541533 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">ISNI: 0000000090686421</span> <span class="auth-chip">GND: 75226-5</span> <span class="auth-chip">LCCN: n83051684</span></td>
+                        </tr>
+                        <tr data-ent-type="organizzazione">
+                            <td><strong>Unidad Popular (Cile, 1969–1981)</strong><br><small>Coalizione politica cilena</small></td>
+                            <td>«governo di Unità popolare»</td>
+                            <td><span class="ent-badge ent-org">Organizzazione</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q830150" target="_blank" rel="noopener noreferrer">Wikidata: Q830150 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/134631977" target="_blank" rel="noopener noreferrer">VIAF: 134631977 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">ISNI: 0000000122893186</span> <span class="auth-chip">LCCN: n81144002</span></td>
+                        </tr>
+                        <tr data-ent-type="organizzazione">
+                            <td><strong>Chiesa Cattolica</strong><br><small>Istituzione religiosa</small></td>
+                            <td>«Chiesa cattolica»</td>
+                            <td><span class="ent-badge ent-org">Organizzazione</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q9592" target="_blank" rel="noopener noreferrer">Wikidata: Q9592 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/130782063" target="_blank" rel="noopener noreferrer">VIAF: 130782063 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">ISNI: 0000000121577637</span></td>
+                        </tr>
+
+                        <!-- CONCETTI, EVENTI E MOVIMENTI (3) -->
+                        <tr data-ent-type="concetto">
+                            <td><strong>Compromesso storico (1973–1979)</strong><br><small>Strategia politica auspicata</small></td>
+                            <td>«compromesso storico»</td>
+                            <td><span class="ent-badge ent-prop">Strategia</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q1620962" target="_blank" rel="noopener noreferrer">Wikidata: Q1620962 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">BNCF: 26802</span> <span class="auth-chip">Gramsci: SCR_0524</span></td>
+                        </tr>
+                        <tr data-ent-type="concetto">
+                            <td><strong>Colpo di Stato in Cile del 1973</strong><br><small>Evento storico (11 settembre 1973)</small></td>
+                            <td>«avvenimenti cileni» · «esperienza cilena» · «golpe reazionario»</td>
+                            <td><span class="ent-badge ent-event">Evento storico</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q856670" target="_blank" rel="noopener noreferrer">Wikidata: Q856670 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">LCSH: sh85023892</span></td>
+                        </tr>
+                        <tr data-ent-type="concetto">
+                            <td><strong>Movimento operaio</strong><br><small>Soggetto collettivo e movimento sociale</small></td>
+                            <td>«movimento operaio»</td>
+                            <td><span class="ent-badge ent-ideo">Movimento</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q200921" target="_blank" rel="noopener noreferrer">Wikidata: Q200921 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">LCSH: sh85073689</span> <span class="auth-chip">GND: 4002581-0</span></td>
+                        </tr>
+
+                        <!-- LUOGHI GEOGRAFICI (4) -->
+                        <tr data-ent-type="luogo">
+                            <td><strong>Repubblica Italiana</strong><br><small>Stato europeo</small></td>
+                            <td>Italia</td>
+                            <td><span class="ent-badge ent-place">Luogo</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q38" target="_blank" rel="noopener noreferrer">Wikidata: Q38 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/152361066" target="_blank" rel="noopener noreferrer">VIAF: 152361066 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">Getty TGN: 1000080</span></td>
+                        </tr>
+                        <tr data-ent-type="luogo">
+                            <td><strong>Repubblica del Cile</strong><br><small>Stato sudamericano</small></td>
+                            <td>Cile</td>
+                            <td><span class="ent-badge ent-place">Luogo</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q298" target="_blank" rel="noopener noreferrer">Wikidata: Q298 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/140653207" target="_blank" rel="noopener noreferrer">VIAF: 140653207 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">Getty TGN: 1000047</span></td>
+                        </tr>
+                        <tr data-ent-type="luogo">
+                            <td><strong>Stati Uniti d'America</strong><br><small>Superpotenza (blocco occidentale)</small></td>
+                            <td>Stati Uniti · Usa</td>
+                            <td><span class="ent-badge ent-place">Luogo</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q30" target="_blank" rel="noopener noreferrer">Wikidata: Q30 &nearr;</a>
+                                <a class="uri-link" href="https://viaf.org/viaf/130168302" target="_blank" rel="noopener noreferrer">VIAF: 130168302 &nearr;</a>
+                            </td>
+                            <td class="auth-chips"><span class="auth-chip">Getty TGN: 7012149</span></td>
+                        </tr>
+                        <tr data-ent-type="luogo">
+                            <td><strong>Unione Sovietica (URSS, 1922–1991)</strong><br><small>Superpotenza (blocco socialista)</small></td>
+                            <td>Unione Sovietica</td>
+                            <td><span class="ent-badge ent-place">Luogo</span></td>
+                            <td>
+                                <a class="uri-link" href="https://www.wikidata.org/wiki/Q15180" target="_blank" rel="noopener noreferrer">Wikidata: Q15180 &nearr;</a>
+                            </td>
+                            <td class="auth-chips">—</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SEZIONE 2: ANALISI QUANTITATIVA DEL CORPUS E DEVELOPER TOOL -->
+        <section class="home-section">
+            <h2 class="section-title">Analisi Quantitativa del Corpus (TEI P5 &amp; Voyant Tools)</h2>
+            <p class="section-intro">
+                Distribuzione delle <strong>313 annotazioni semantiche XML/TEI P5</strong> e delle principali famiglie lessicali estratte dai tre saggi integrali di Enrico Berlinguer su «Rinascita» (<strong>9.609 token</strong> nel testo dei 3 saggi — <strong>9.654</strong> con titoli e intestazioni su Voyant Tools — distribuiti in <strong>84 paragrafi</strong> e <strong>4 sottotitoli interni</strong>).
+            </p>
+
+            <div class="analysis-panel">
+                <div class="chart-controls-bar">
+                    <div class="filter-btn-group" role="group" aria-label="Seleziona dataset del grafico">
+                        <button class="active-filter" onclick="renderDataChart('tei-all', this)">📊 Trilogia Completa (313 tag)</button>
+                        <button onclick="renderDataChart('tei-1', this)">Art. I — 28 Sett. (95 tag)</button>
+                        <button onclick="renderDataChart('tei-2', this)">Art. II — 5 Ott. (81 tag)</button>
+                        <button onclick="renderDataChart('tei-3', this)">Art. III — 12 Ott. (137 tag)</button>
+                        <button onclick="renderDataChart('voyant', this)">🔎 Voyant Tools: Frequenze Lessicali</button>
+                    </div>
+                </div>
+
+                <div id="chart-subtitle" class="chart-subtitle">
+                    Distribuzione complessiva delle 313 marcature semantiche XML/TEI P5 nei tre saggi integrali (28 sett. – 12 ott. 1973)
+                </div>
+
+                <div id="interactive-chart-container">
+                    <!-- Popolato dinamicamente da renderDataChart() in js/main.js -->
+                </div>
+
+                <div class="data-downloads-bar">
+                    <span><strong>File sorgenti aperti (XML):</strong></span>
+                    <a href="xml/berlinguer-dc.xml" download="berlinguer-dc.xml">📥 Metadati Dublin Core (berlinguer-dc.xml)</a>
+                    <a href="xml/berlinguer-tei.xml" download="berlinguer-tei.xml">📥 Edizione integrale XML/TEI P5 (berlinguer-tei.xml)</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>Anatomia del Compromesso Storico (1972-1978)</strong> — Progetto di Digital Humanities e Patrimonio Culturale sul Web</p>
+        <p>Standard XML: Dublin Core (ISO 15836), XML/TEI P5 · Modelli di riferimento: VRA Core 4.0, METS/MODS, PBCore 2.1 | Licenza <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
